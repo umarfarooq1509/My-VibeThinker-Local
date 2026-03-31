@@ -1,0 +1,14 @@
+transformers==4.54.0
+accelerate
+sentencepiece
+pandas
+pyarrow
+datasets
+bitsandbytes
+protobuf
+fastapi
+uvicorn[standard]
+protobuf
+fastapi
+uvicorn[standard]
+ 

@@ -1,3 +1,8 @@
 .DS_Store
 eval/.DS_Store
 eval/code/.DS_Store
+venv/
+__pycache__/
+*.pyc
+models/
+*.log
